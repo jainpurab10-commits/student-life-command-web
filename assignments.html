@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- Correct viewport -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Helpful for viva + search -->
+    <meta name="description" content="Assignments and exams planner page from Student Life Command Center, with trackers and a demo form built using HTML and CSS.">
+    <title>Assignments & Exams — Student Life Command Center</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <span class="logo1">Student Life</span>
+            <span class="logo2">Command Center</span>
+        </div>
+        <nav class="nav" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="timetable.html">Timetable</a>
+            <a href="assignments.html">Assignments</a>
+            <a href="attendance.html">Attendance</a>
+            <a href="resources.html">Resources</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <main class="content">
+        <section class="s1">
+            <h1>Assignments &amp; Exams Planner</h1>
+            <p>
+                This page is for dumping all assignments, tests and project work in one place, so I can see what's coming instead of remembering at the last minute.
+            </p>
+        </section>
+
+        <section class="page">
+            <h2>Assignment Tracker</h2>
+            <div class="table">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>S. No.</th>
+                            <th>Subject</th>
+                            <th>Assignment Title</th>
+                            <th>Given On</th>
+                            <th>Due Date</th>
+                            <th>Priority</th>
+                            <th>Status</th>
+                            <th>Remarks</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th>1</th>
+                            <td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+                        </tr>
+                        <tr>
+                            <th>2</th>
+                            <td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+                        </tr>
+                        <tr>
+                            <th>3</th>
+                            <td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+                        </tr>
+                        <tr>
+                            <th>4</th>
+                            <td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+                        </tr>
+                        <tr>
+                            <th>5</th>
+                            <td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="page">
+            <h2>Exam &amp; Test Planner</h2>
+            <div class="table">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>S. No.</th>
+                            <th>Date</th>
+                            <th>Day</th>
+                            <th>Subject</th>
+                            <th>Exam Type</th>
+                            <th>Syllabus / Units</th>
+                            <th>Time</th>
+                            <th>Remarks</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th>1</th>
+                            <td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+                        </tr>
+                        <tr>
+                            <th>2</th>
+                            <td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+                        </tr>
+                        <tr>
+                            <th>3</th>
+                            <td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+                        </tr>
+                        <tr>
+                            <th>4</th>
+                            <td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+                        </tr>
+                        <tr>
+                            <th>5</th>
+                            <td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="page">
+            <h2>Add New Assignment (Form Demo)</h2>
+            <form class="form" method="post">
+                <div class="grid">
+                    <div class="field">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="e.g. Web Development" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="title">Assignment title</label>
+                        <input type="text" id="title" name="title" placeholder="e.g. Design a timetable page" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="type">Type</label>
+                        <select id="type" name="type">
+                            <option value="assignment">Assignment</option>
+                            <option value="test">Test</option>
+                            <option value="project">Project</option>
+                            <option value="lab-record">Lab Record</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label for="given-on">Given on</label>
+                        <input type="date" id="given-on" name="given-on">
+                    </div>
+
+                    <div class="field">
+                        <label for="due-date">Due date</label>
+                        <input type="date" id="due-date" name="due-date">
+                    </div>
+
+                    <div class="field">
+                        <span class="field-label">Priority</span>
+                        <div class="radio-group">
+                            <label><input type="radio" name="priority" value="low"> Low</label>
+                            <label><input type="radio" name="priority" value="medium" checked> Medium</label>
+                            <label><input type="radio" name="priority" value="high"> High</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn1">Submit (Demo)</button>
+                    <button type="reset" class="btn btn2">Reset</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Student Life Command Center | Created by Purab Jain.</p>
+    </footer>
+</body>
+</html>

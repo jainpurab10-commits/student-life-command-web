@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- fixed viewport -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact page for Student Life Command Center — demo contact form showing form elements and layout.">
+    <title>Contact — Student Life Command Center</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <span class="logo1">Student Life</span>
+            <span class="logo2">Command Center</span>
+        </div>
+        <nav class="nav" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="timetable.html">Timetable</a>
+            <a href="assignments.html">Assignments</a>
+            <a href="attendance.html">Attendance</a>
+            <a href="resources.html">Resources</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <main class="content">
+        <section class="s1">
+            <h1>Contact</h1>
+            <p>
+                This is a sample contact page for my project. The form below is just a demo
+                to show how a real contact form would look in this website.
+            </p>
+        </section>
+            <div>
+                <h2>Contact Form (Demo)</h2>
+                <form class="form" method="post">
+                    <div class="grid">
+                        <div class="field">
+                            <label for="name">Full name</label>
+                            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="email">Email address</label>
+                            <input type="email" id="email" name="email" placeholder="name@example.com" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="Reason for contact">
+                        </div>
+
+                        <div class="field">
+                            <span> Reason for contact </span>
+                            <div class="radio">
+                                <label><input type="radio" name="reason" value="feedback" checked> Feedback</label>
+                                <label><input type="radio" name="reason" value="suggestion"> Suggestion</label>
+                                <label><input type="radio" name="reason" value="problem"> Problem</label>
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="4"
+                                placeholder="Write your message or feedback here..."></textarea>
+                        </div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn1">Send Message (Demo)</button>
+                        <button type="reset" class="btn btn2">Reset</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Student Life Command Center | Created by Purab Jain.</p>
+    </footer>
+</body>
+</html>
